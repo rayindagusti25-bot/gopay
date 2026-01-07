@@ -570,6 +570,29 @@
       color: #0055ff;
       font-weight: 600;
     }
+    /* --- KODE RAHASIA AGAR MUNCUL SEMUA DI FIGMA --- */
+.page-content, .view-section {
+    display: block !important; /* Paksa semua halaman muncul */
+    opacity: 1 !important;
+    transform: none !important;
+    position: relative !important;
+    padding-bottom: 50px !important;
+    border-bottom: 10px dashed red; /* Garis merah pemisah antar halaman */
+    margin-bottom: 20px;
+    height: auto !important;
+    overflow: visible !important;
+}
+
+.app-frame, .app-container {
+    height: auto !important; /* Biarkan HP memanjang ke bawah */
+    max-height: none !important;
+    overflow: visible !important;
+}
+
+/* Sembunyikan Navigasi bawah agar tidak mengganggu saat crop */
+.nav-bar, .bottom-nav {
+    display: none !important; 
+}
   </style>
 </head>
 <body>
